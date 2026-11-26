@@ -1,0 +1,14 @@
+fs_world_data/
+*.json
+!valid_events.json
+
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/
